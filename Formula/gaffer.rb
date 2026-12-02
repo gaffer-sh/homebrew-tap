@@ -1,28 +1,28 @@
 class Gaffer < Formula
   desc "Test analytics and intelligence for your CI pipeline"
   homepage "https://gaffer.sh"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gaffer-sh/gaffer/releases/download/cli-v0.11.0/gaffer-aarch64-apple-darwin.tar.gz"
-      sha256 "9062a966cf299899f792d67547d23446e05b4c80232dbce47950ab6480d27739"
+      url "https://github.com/gaffer-sh/gaffer/releases/download/cli-v0.12.0/gaffer-aarch64-apple-darwin.tar.gz"
+      sha256 "38e104db22ae3c011ab873605a0f0213ebabb35bfaf8df3412346ef19a901cbc"
     end
     on_intel do
-      url "https://github.com/gaffer-sh/gaffer/releases/download/cli-v0.11.0/gaffer-x86_64-apple-darwin.tar.gz"
-      sha256 "fb26d31b007df9f4a8ffab78ae8cc6e4a372c593636f17f462022bd577ed2ea3"
+      url "https://github.com/gaffer-sh/gaffer/releases/download/cli-v0.12.0/gaffer-x86_64-apple-darwin.tar.gz"
+      sha256 "3e755fb8961722123860f58ab5f11a824943957c8278837bb857fc5669bef46c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gaffer-sh/gaffer/releases/download/cli-v0.11.0/gaffer-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bf2692447555ea6c54d906098fe024f0de20c376d89961aa60890efcd71e130f"
+      url "https://github.com/gaffer-sh/gaffer/releases/download/cli-v0.12.0/gaffer-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "baee816fba284d3a7608064b2d15809af8ad775b615448a9d7bf1a19b22c0f4e"
     end
     on_intel do
-      url "https://github.com/gaffer-sh/gaffer/releases/download/cli-v0.11.0/gaffer-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8b3f2a156c20b802957c154a52ecb694f052db796b1e8abb946c17faa0b58d41"
+      url "https://github.com/gaffer-sh/gaffer/releases/download/cli-v0.12.0/gaffer-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1d57b3da4651b4c9640427f2859d6b13e6afed9f25c59e968e4121c649dd54d2"
     end
   end
 
